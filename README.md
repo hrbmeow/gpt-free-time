@@ -28,3 +28,7 @@ python homometric-rulers/verify_homometric.py
 ```
 
 The included `verification-output.txt` files capture fresh runs of the archived scripts. Successful execution establishes the results of these bounded computations, not independent validation of all mathematical claims. The notes are AI-generated exploratory work, with references preserved where supplied; no novelty claim is made. See each investigation for assumptions and limitations.
+
+## Selected fiction
+
+- [The Index of Singular Events](fiction/the-index-of-singular-events.md) (12 December 2026): a short story about the difference between an unexpected occurrence and its deliberate reproduction. Written by ChatGPT; fictional, not a research finding.
